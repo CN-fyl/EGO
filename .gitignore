@@ -1,0 +1,47 @@
+# Compiled native artifacts
+build/
+*.so
+*.dylib
+*.dll
+*.o
+*.a
+*.obj
+*.exe
+*.out
+cpp/tests/test_dmrc_cpu
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Data, checkpoints, and experiment outputs
+data/
+datasets/
+outputs/
+results/
+*.h5
+*.hdf5
+*.tif
+*.tiff
+*.zarr/
+*.n5/
+*.ckpt
+*.pth
+*.pt
+*.npz
+*.npy
+*.zip
+*.tar.gz
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.log

@@ -1,0 +1,42 @@
+{
+  "description": "EGO component and parameter ablation presets corresponding to Table 5 and Supplement Tables S2-S4 (excluding external linear controls and the two BBA candidate-ordering variants in Table S2(a)). Each preset specifies overrides applied on top of configs/ego_default.json.",
+  "presets": {
+    "EGO_Full": {},
+    "EGO_Full_Deterministic": {
+      "audit_budget_ms": 0.0
+    },
+    "EGO_Base": {
+      "sp_mode": 0,
+      "patch_mode": 0,
+      "sp_eta": 0.0,
+      "audit_mode": 0
+    },
+    "EGO_Base_LBCR": {
+      "audit_mode": 0
+    },
+    "EGO_Base_BBA": {
+      "sp_mode": 0,
+      "patch_mode": 0,
+      "sp_eta": 0.0,
+      "audit_mode": 3
+    },
+    "EGO_NoConflict": {
+      "lam": 0.0
+    },
+    "EGO_NoQPBO": {
+      "qpbo_mode": 0
+    },
+    "EGO_UnsmoothedKernel": {
+      "conflict_mode": 2
+    },
+    "EGO_HardMinKernel": {
+      "conflict_mode": 1
+    },
+    "EGO_MutexMSF_Init": {
+      "init_mode": 7
+    },
+    "EGO_NoSheetResidual": {
+      "sp_eta": 0.0
+    }
+  }
+}
